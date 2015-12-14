@@ -27,7 +27,7 @@ sudo docker history id
 sudo docker kill/stop id
 删除镜像或者容器
 sudo docker rm/rmi id   
-11. 登陆到edxapp并且加载环境（这些都不太需要，只是演示如何登陆其他用户）
+11. 登陆到edxapp并且加载环境（这些都不太需要，只是演示如何登陆其他用户）  
 sudo -u edxapp /bin/bash
 source /edx/app/edxapp/edxapp_env
 paver devstack [--fast] lms/studio   
