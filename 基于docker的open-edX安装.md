@@ -7,14 +7,15 @@ sudo docker pull wwj718/edx_cypress_docker:1.21
 sudo docker run -itd -p 80:80 -p 2022:22 -p 18010:18010 wwj718/edx_cypress_docker:1.21   
 成功之后会输出一段数字字母字符串   
 4. SSH登陆到EDX里面去，用户名root密码edx    
-   ssh root@localhost -p 2022
-5. 使用Pycharm开发的话，只需要把remote Python interpreters指向docker中的/edx/app/edxapp/venvs/edxapp/bin/python即可
-6. git clone平台代码，比如用种瓜大神的git clone -b edx_cn/cypress_cn https://github.com/easy-edx/edx-platform.git ~/edx-platform
+   ssh root@localhost -p 2022  
+5. 使用Pycharm开发的话，只需要把remote Python interpreters指向docker中的/edx/app/edxapp/venvs/edxapp/bin/python即可  
+6. git clone平台代码，比如用种瓜大神的
+   git clone -b edx_cn/cypress_cn https://github.com/easy-edx/edx-platform.git ~/edx-platform    
 7. 如果是开发的时候不需要运行第3步，直接运行开发环境即可，-v 后面是你想要挂在的目录以及映射到docker里面的目录，值得说明的是，edx的所有代码在根目录下，不要ssh进去之后用命令ls查看，没有代码就认为安装失败了，请直接进入/edx（根目录下）目录查看即可。    
-sudo docker run -itd -p 5000:5000 -p 5010:5010 -p 2022:22 -v ~/edx-platform:/edx/app/edxapp/edx-platform-dev wwj718/edx_cypress_docker:1.21
-结束之后，记得保持良好的习惯关闭容器，避免导致不必要的错误（sudo docker stop id）。
-8. 编写完代码启动cms和lms是在/edx_dev目录下有start_lms和start_cms直接运行即可，打开5000,5010端口即可看到lms和cms。代码的保存是在你的本机上而不是虚拟机里面，所以请自行的做好备份（用github）。
-9. 每次不必重新启动一个容器，查看所有容器sudo docker ps -a然后重启你需要的容器sudo docker start id(id就是之前查看的容器的ID一串数字)，这样做的好处是你想要删除某些镜像的时候不必清除冗余的一些依赖。
+sudo docker run -itd -p 5000:5000 -p 5010:5010 -p 2022:22 -v ~/edx-platform:/edx/app/edxapp/edx-platform-dev wwj718/edx_cypress_docker:1.21  
+结束之后，记得保持良好的习惯关闭容器，避免导致不必要的错误（sudo docker stop id）。  
+8. 编写完代码启动cms和lms是在/edx_dev目录下有start_lms和start_cms直接运行即可，打开5000,5010端口即可看到lms和cms。代码的保存是在你的本机上而不是虚拟机里面，所以请自行的做好备份（用github）。  
+9. 每次不必重新启动一个容器，查看所有容器sudo docker ps -a然后重启你需要的容器sudo docker start id(id就是之前查看的容器的ID一串数字)，这样做的好处是你想要删除某些镜像的时候不必清除冗余的一些依赖。  
 10. docker的一些有用操作
 查看容器运行的程序
 sudo docker top id
@@ -25,11 +26,11 @@ sudo docker history id
 终止运行的容器
 sudo docker kill/stop id
 删除镜像或者容器
-sudo docker rm/rmi id
+sudo docker rm/rmi id   
 11. 登陆到edxapp并且加载环境（这些都不太需要，只是演示如何登陆其他用户）
 sudo -u edxapp /bin/bash
 source /edx/app/edxapp/edxapp_env
-paver devstack [--fast] lms/studio
-12. 如果启动容器的时候碰到错误，提示无法连接容器，请重启docker服务或者重启机器。
-13. 最好看一看熟悉一下流程。分工协作，或者开发一个XBLOCK请参考种瓜大神的博客
+paver devstack [--fast] lms/studio   
+12. 如果启动容器的时候碰到错误，提示无法连接容器，请重启docker服务或者重启机器。   
+13. 最好看一看熟悉一下流程。分工协作，或者开发一个XBLOCK请参考种瓜大神的博客   
 14. 如果是windows环境，请找到你的docker的虚拟机的IP替换上面的localhost
