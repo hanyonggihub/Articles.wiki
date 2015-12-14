@@ -1,5 +1,4 @@
-Welcome to the Articles wiki!
-基于docker的open edX安装
+# 基于docker的open edX安装
 Nov 26, 2015
 
 安装环境 ubuntu14.04
