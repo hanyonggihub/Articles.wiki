@@ -28,7 +28,7 @@
 5.安装pelican和markdown，至于为什么使用markdown语法，这就看个人喜好呢，下载的markdownpad就是window下markdown的编辑器呢，非常简单，linux等其它操作系统编辑器请自行google。你也可以选用REST语法，具体请参见[markdown](http://daringfireball.net/projects/markdown/syntax)教程和[REST教程](https://beinggeekbook.readthedocs.org/en/latest/rst.html)。
 pip install pelican
 pip install markdown  
-# 主体搭建
+### 主体搭建
 打开git bash，进入一个自己喜欢的文件夹（注意文件夹名最好不为空，因为后续make html命令会出错），执行以下命令
 
 mkdir blog //创建文件夹，名称可根据自己喜欢定
