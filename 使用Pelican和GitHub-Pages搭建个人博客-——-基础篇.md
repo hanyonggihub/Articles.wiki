@@ -1,3 +1,4 @@
+![](http://image.baidu.com/search/detail?ct=503316480&z=0&tn=baiduimagedetail&ipn=d&cl=2&cm=1&sc=0&lm=-1&ie=gbk&pn=0&rn=1&di=8952517750&ln=30&word=%CD%BC%C6%AC&os=1476752734,2742259091&cs=1070902365,2619384777&objurl=http%3A%2F%2Fpic.nipic.com%2F2007-11-09%2F2007119122519868_2.jpg&bdtype=0&simid=3155933075,3836480690&fr=ala&ala=1&alatpl=others&pos=1)
 转自http://www.xycoding.com/articles/2013/11/21/blog-create/   
 前言  
 一直以来都希望拥有属于自己的个人博客，随性发点信息，写点技术感想，记录自己的生活，重要的是不受广告的影响、不被河蟹、不会担心有一天被莫名其妙地消失。作为一名技术渣硕，抛弃拿来主义，勇于摸索，踏出第一步，不再纸上谈兵，从现在开始。
