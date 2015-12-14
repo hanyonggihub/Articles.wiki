@@ -5,7 +5,7 @@ curl -sSL https://get.daocloud.io/docker | sh
 sudo docker pull wwj718/edx_cypress_docker:1.21     
 3. 运行edx，其中的端口映射2022是ssh端口，80和18010分别是lms和cms的页面（完全开启大概需要十几秒，端口冲突请随机分配端口sudo docker run -itd -P wwj718/edx_cypress_docker:1.21）。     
 sudo docker run -itd -p 80:80 -p 2022:22 -p 18010:18010 wwj718/edx_cypress_docker:1.21   
-成功之后会输出一段数字字母字符串
+成功之后会输出一段数字字母字符串   
 4. SSH登陆到EDX里面去，用户名root密码edx    
 ssh root@localhost -p 2022
 5. 使用Pycharm开发的话，只需要把remote Python interpreters指向docker中的/edx/app/edxapp/venvs/edxapp/bin/python即可
