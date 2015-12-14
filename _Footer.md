@@ -1,1 +1,1 @@
-转自http://ch710798472.github.io/blog/edx/2015/11/26/docker-edx-install.html
+转自http://www.xycoding.com/articles/2013/11/21/blog-create/
