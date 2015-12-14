@@ -4,7 +4,7 @@ curl -sSL https://get.daocloud.io/docker | sh
 2. 拉取docker镜像文件,我们使用的是种瓜大神的版本https://hub.docker.com/r/wwj718/edx_cypress_docker/，最后是版本号，如有更新请改成你想要的版本,大概下载会有2G多一点，但是解压之后有5G多一点，但是由于种瓜大神当时命名错误，所以会拉取两个版本，所以剩余空间要10以上才能完成安装，可能之后会修复的，那就不用安装完成之后在删除了其中一个了，最后会告诉你怎么删除。   
 sudo docker pull wwj718/edx_cypress_docker:1.21     
 3. 运行edx，其中的端口映射2022是ssh端口，80和18010分别是lms和cms的页面（完全开启大概需要十几秒，端口冲突请随机分配端口sudo docker run -itd -P wwj718/edx_cypress_docker:1.21）。     
-sudo docker run -itd -p 80:80 -p 2022:22 -p 18010:18010 wwj718/edx_cypress_docker:1.21
+sudo docker run -itd -p 80:80 -p 2022:22 -p 18010:18010 wwj718/edx_cypress_docker:1.21   
 成功之后会输出一段数字字母字符串
 4. SSH登陆到EDX里面去，用户名root密码edx    
 ssh root@localhost -p 2022
