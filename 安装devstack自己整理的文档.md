@@ -139,7 +139,7 @@ http://www.nlsde.buaa.edu.cn/~test/vagrant-images_
 或者http://mirrors.edustack.org/
 然后再执行后面的步骤
 
-（http://mirrors.edustack.org/）
+（http://mirrors.edustack.org/）  
 3.如果需要安装网卡，则（http://www.cnblogs.com/Sophiawow/p/3654120.html）  
 1. 点击下载e1000e（https://downloadcenter.intel.com/download/15817）  
 2. 安装：  
