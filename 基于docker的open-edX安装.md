@@ -1,4 +1,4 @@
-安装环境 ubuntu14.04
+安装环境 ubuntu14.04  
 1. 安装使用docker：
 curl -sSL https://get.daocloud.io/docker | sh    
 2. 拉取docker镜像文件,我们使用的是种瓜大神的版本https://hub.docker.com/r/wwj718/edx_cypress_docker/，最后是版本号，如有更新请改成你想要的版本,大概下载会有2G多一点，但是解压之后有5G多一点，但是由于种瓜大神当时命名错误，所以会拉取两个版本，所以剩余空间要10以上才能完成安装，可能之后会修复的，那就不用安装完成之后在删除了其中一个了，最后会告诉你怎么删除。   
