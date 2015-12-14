@@ -35,7 +35,7 @@ mkdir blog //创建文件夹，名称可根据自己喜欢定
 cd blog
 pelican-quickstart
 pelican-quickstart执行命令后，会提示输入博客的配置项，除了少数几个必填以外，其它都可以选择默认，而且都可以在pelicanconf.py文件中进行更改，所以你可以随意选择，如下图~
-![](C:\Users\hanyong\Desktop\图\1.png)
+![1.png](C:\Users\hanyong\Desktop\图)
 pelican-quickstart
 
 命令成功执行后，会出现pelican的框架，如下所示
