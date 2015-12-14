@@ -6,26 +6,26 @@
 知识储备
 搭建博客的工具选用了基于python的pelican，相比wordpress等其它工具来说，它比较轻盈并有很多令人兴奋的特性，再配合免费无限制的github pages，近乎完美。搭建过程中涉及如下技术知识，不过你不必害怕，只是使用它们的开源框架而已，并不需要自己编码，点击可以了解它们是如何的强大，当然你也可以略过它们，后面遇到时再进行了解。
 假如你不能打开它们，原因你懂的，请爬墙解决~
-github
-github pages
-git
-python
-pip
-pelican
-markdown
-markdownpad
-下载安装
+[github](https://github.com/)
+[github pages](https://pages.github.com/)
+[git](http://git-scm.com/)
+[python](https://www.python.org/)
+[pip](https://pypi.python.org/pypi)
+[pelican](http://blog.getpelican.com/)
+[markdown](http://daringfireball.net/projects/markdown/syntax)
+[markdownpad](http://markdownpad.com/)
+**下载安装**
 请点击下载以下内容，本文会一步一步介绍如何安装，不着急，慢慢来。
-python3下载
-git下载
-pip下载
-markdownpad下载
-window下make下载
+[python3下载](https://www.python.org/getit/)
+[git下载](https://git-for-windows.github.io/)
+[pip下载](https://pypi.python.org/pypi/distribute#downloads)
+[markdownpad下载](http://markdownpad.com/)
+[window下make下载](http://www.equation.com/servlet/equation.cmd?fa=make)
 1.安装python，这个就不用多说了吧~
-2.安装git，简单。git bash使用教程请参见官方文档~
+2.安装git，简单。git bash使用教程请参见[官方文档](http://www.git-scm.com/book/zh/v2)~
 3.将python安装文件夹中scripts和make.exe加入环境变量。
-4.安装pip，具体可以看官网介绍，或者Windows环境在python3装pip。
-5.安装pelican和markdown，至于为什么使用markdown语法，这就看个人喜好呢，下载的markdownpad就是window下markdown的编辑器呢，非常简单，linux等其它操作系统编辑器请自行google。你也可以选用REST语法，具体请参见[markdown](http://daringfireball.net/projects/markdown/syntax)教程和REST教程。
+4.安装pip，具体可以看[官网介绍](http://www.pip-installer.org/en/latest/installing.html)，或者[Windows环境在python3装pip](http://tech.crandom.com/2011/10/21/python3_pip.html)。
+5.安装pelican和markdown，至于为什么使用markdown语法，这就看个人喜好呢，下载的markdownpad就是window下markdown的编辑器呢，非常简单，linux等其它操作系统编辑器请自行google。你也可以选用REST语法，具体请参见[markdown](http://daringfireball.net/projects/markdown/syntax)教程和[REST教程](https://beinggeekbook.readthedocs.org/en/latest/rst.html)。
 pip install pelican
 pip install markdown
 主体搭建
@@ -53,7 +53,7 @@ blog/
 
 markdown
 
-图中左侧是我们书写的markdown格式的源文件，右边则是即使预览效果，很棒吧~ 至于源文件顶部Title,Date,Category等内容则是必须的，具体可参见文档，它们各自意义如下
+图中左侧是我们书写的markdown格式的源文件，右边则是即使预览效果，很棒吧~ 至于源文件顶部Title,Date,Category等内容则是必须的，具体可参见[文档](http://docs.getpelican.com/en/3.3.0/getting_started.html#writing-content-using-pelican)，它们各自意义如下
 
 Title: 文章标题
 Date: 创建日期
@@ -73,18 +73,18 @@ make serve
 make serve命令也可由第二行替代，在浏览器中输入http://localhost:8000即可看到博文效果。
 
 主题选择
-回到blog目录下，按如下步骤下载pelican官方主题，从里面挑选出自己喜欢的主题吧，大多数主题预览界面你可以打开这个网页进行查看。不过如今pelican又新出了很多主题，所以你需看看pelican主题开源库。
+回到blog目录下，按如下步骤下载pelican官方主题，从里面挑选出自己喜欢的主题吧，大多数主题预览界面你可以打开这个网页进行查看。不过如今pelican又新出了很多主题，所以你需看看[pelican主题开源库](https://github.com/getpelican/pelican-themes)。
 
 git clone https://github.com/getpelican/pelican-themes.git
-打开pelicanconf.py配置文件，更改或添加THEME为自己喜欢的主题，例如本博客所挑选的gum，更多的配置含义请关注官方文档。
+打开pelicanconf.py配置文件，更改或添加THEME为自己喜欢的主题，例如本博客所挑选的gum，更多的配置含义请关注[官方文档](http://docs.getpelican.com/en/3.3.0/settings.html)。
 
 THEME = 'pelican-themes/gum'
 添加评论系统
-开启个人博客的原因在于分享知识，分享就需要交流，评论模块当然少不了。在Disqus上申请帐号，按照流程Disqus会分配给你站点的Shortname，记牢Shortname，如果忘了请进入admin/settings中查看。然后同理，在pelicanconf.py添加
+开启个人博客的原因在于分享知识，分享就需要交流，评论模块当然少不了。在[Disqus](https://disqus.com/)上申请帐号，按照流程Disqus会分配给你站点的Shortname，记牢Shortname，如果忘了请进入admin/settings中查看。然后同理，在pelicanconf.py添加
 
 DISQUS_SITENAME = Shortname
 博文发布
-经过以上的折腾，离成功只差最后一步呢。写好的博文总要找个站点发布吧，本文基于github pages，当然你也可以选择你熟悉的站点服务器。具体步骤如官方教程，非常简单。按照官方教程，你就拥有一个二级域名和一个版本库，比如我的http://cowfighting.github.com/，当然现在访问会出现跳转，这在后面独立域名章节会介绍。
+经过以上的折腾，离成功只差最后一步呢。写好的博文总要找个站点发布吧，本文基于github pages，当然你也可以选择你熟悉的站点服务器。具体步骤如[官方教程](https://help.github.com/articles/creating-pages-with-the-automatic-generator/)，非常简单。按照官方教程，你就拥有一个二级域名和一个[版本库](https://github.com/cowfighting/cowfighting.github.io)，比如我的[http://cowfighting.github.com/](http://cowfighting.github.com/)，当然现在访问会出现跳转，这在后面独立域名章节会介绍。
 
 进入上一章节所示的output目录下，依次执行以下命令
 
@@ -94,7 +94,7 @@ git remote add origin https://github.com/cowfighting/cowfighting.github.io
 git pull origin master
 git commit -m 'first blog'
 git push origin master
-熟悉git的同学肯定知道上述命令表达的是什么意思吧，如果你还不甚了解，没关系，先照做或者看看git的官方文档。上述命令很长，如果你比较熟悉了，可以修改Makefile文件进行一键上传~
+熟悉git的同学肯定知道上述命令表达的是什么意思吧，如果你还不甚了解，没关系，先照做或者看看git的[官方文档](http://www.git-scm.com/book/zh/v2)。上述命令很长，如果你比较熟悉了，可以修改Makefile文件进行一键上传~
 
 最后打开浏览器输入github pages的二级域名，效果如下
 
