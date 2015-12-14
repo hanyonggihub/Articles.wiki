@@ -124,10 +124,10 @@ VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox
 
 
 注意：
-1.执行vagrant up时输入  sudo vagrant up
+1.执行vagrant up时输入  sudo vagrant up  
 
-2.如果出现安装ruby1.9.3，则访问http://www.xuebuyuan.com/1303770.html
-
+2.如果出现安装ruby1.9.3，则访问http://www.xuebuyuan.com/1303770.html  
+ 
 
 https://github.com/edx/configuration/wiki/edX-Developer-Stack
 按上面的步骤安装，在执行完中间的步骤
@@ -140,16 +140,16 @@ http://www.nlsde.buaa.edu.cn/~test/vagrant-images_
 然后再执行后面的步骤
 
 （http://mirrors.edustack.org/）
-3.如果需要安装网卡，则（http://www.cnblogs.com/Sophiawow/p/3654120.html）
-1. 点击下载e1000e（https://downloadcenter.intel.com/download/15817）
-2. 安装：
+3.如果需要安装网卡，则（http://www.cnblogs.com/Sophiawow/p/3654120.html）  
+1. 点击下载e1000e（https://downloadcenter.intel.com/download/15817）  
+2. 安装：  
   tar -zxvf e1000e-3.0.4.tar.gz  //(写这篇文章时的版本)
   cd e1000e-3.0.4/src
   make install //这将文件安装到/lib/modules/'uname -r'/kernel/drivers/net/e1000e/e1000e.[k]o不同版本的linux安装的位置可能不同
   modprobe e1000e
   insmod /lib/modules/'uname -r'/kernel/drivers/net/e1000e/e1000e.ko其中uname -r 为内核版本，命令中可以直接这样打，也可以事先查看，用实际的版本号代替
 然后运行到这里就可以了。
-重启，关机后开机等，还都能连上，说明成功了---------受了好多次教训之后的“遗留症”=_=
+重启，关机后开机等，还都能连上，说明成功了---------受了好多次教训之后的“遗留症”=_=  
 ### 六、安装pycharm
 http://www.cnblogs.com/zhcncn/p/4027025.html
 
