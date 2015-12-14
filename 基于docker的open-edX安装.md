@@ -7,7 +7,7 @@ sudo docker pull wwj718/edx_cypress_docker:1.21
 sudo docker run -itd -p 80:80 -p 2022:22 -p 18010:18010 wwj718/edx_cypress_docker:1.21   
 成功之后会输出一段数字字母字符串   
 4. SSH登陆到EDX里面去，用户名root密码edx    
-ssh root@localhost -p 2022
+   ssh root@localhost -p 2022
 5. 使用Pycharm开发的话，只需要把remote Python interpreters指向docker中的/edx/app/edxapp/venvs/edxapp/bin/python即可
 6. git clone平台代码，比如用种瓜大神的git clone -b edx_cn/cypress_cn https://github.com/easy-edx/edx-platform.git ~/edx-platform
 7. 如果是开发的时候不需要运行第3步，直接运行开发环境即可，-v 后面是你想要挂在的目录以及映射到docker里面的目录，值得说明的是，edx的所有代码在根目录下，不要ssh进去之后用命令ls查看，没有代码就认为安装失败了，请直接进入/edx（根目录下）目录查看即可。    
